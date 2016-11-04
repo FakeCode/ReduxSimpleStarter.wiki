@@ -1,4 +1,5 @@
 ReduxSimpleStarter
+* To run this application, get [youtube api](https://console.developers.google.com) and set it in src/index.js
 
 Interested in learning [Redux]
 
